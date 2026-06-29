@@ -78,26 +78,6 @@ Anonymised user-level session data, split into train / public-test / private-tes
 
 The small gap between CV and test F1 suggests the model generalised well without significant overfitting. Feature importance consistently pointed to engagement signals (`Products_Viewed`, `Pages_Viewed`, `Time_On_Site`, and the engineered engagement features) as the strongest drivers, while static demographic fields contributed little.
 
-## Tech Stack
 
-`Python` · `pandas` · `NumPy` · `scikit-learn` · `XGBoost` · `seaborn` / `matplotlib`
 
-## Repository Contents
 
-```
-.
-├── ecommerce-conversion-prediction-xgboost.ipynb   # Full pipeline: EDA → preprocessing → modelling → submission
-├── E-Commerce_Conversion_Prediction_Project_Report.pdf  # One-page methodology report
-└── README.md
-```
-
-## Possible Extensions
-
-- Stack/blend the four trained models instead of picking a single best performer
-- Use SHAP values for more rigorous feature attribution
-- Target-encode `Browser_Version` / `Campaign_Code` instead of label encoding
-- Calibrate predicted probabilities (e.g. isotonic regression) before threshold selection
-
----
-
-*Built independently as a complete, reproducible ML workflow for tabular binary classification under class imbalance.*
